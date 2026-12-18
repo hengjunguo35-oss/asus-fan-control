@@ -1,0 +1,37 @@
++ 0.0s cpuFan=2200 gpuFan=0 cpuT=59 gpuT=43 genDone=False
++ 1.0s cpuFan=2200 gpuFan=0 cpuT=60 gpuT=51 genDone=False
++ 2.0s cpuFan=2300 gpuFan=0 cpuT=60 gpuT=52 genDone=False
++ 3.0s cpuFan=2200 gpuFan=0 cpuT=62 gpuT=51 genDone=False
++ 4.0s cpuFan=2200 gpuFan=0 cpuT=63 gpuT=52 genDone=False
++ 5.0s cpuFan=2200 gpuFan=0 cpuT=63 gpuT=52 genDone=False
++ 6.0s cpuFan=2200 gpuFan=1300 cpuT=63 gpuT=52 genDone=False
++ 7.0s cpuFan=2200 gpuFan=1500 cpuT=64 gpuT=53 genDone=False
++ 8.0s cpuFan=2200 gpuFan=1500 cpuT=69 gpuT=53 genDone=False
++ 9.0s cpuFan=2200 gpuFan=1600 cpuT=65 gpuT=54 genDone=False
++10.0s cpuFan=2200 gpuFan=1600 cpuT=64 gpuT=54 genDone=False
++11.0s cpuFan=2300 gpuFan=1700 cpuT=65 gpuT=55 genDone=False
++12.0s cpuFan=2400 gpuFan=1800 cpuT=65 gpuT=55 genDone=False
++13.0s cpuFan=2400 gpuFan=1800 cpuT=67 gpuT=55 genDone=False
++14.0s cpuFan=2500 gpuFan=1900 cpuT=62 gpuT=50 genDone=True
++15.0s cpuFan=2500 gpuFan=1900 cpuT=63 gpuT=50 genDone=True
++16.0s cpuFan=2500 gpuFan=2000 cpuT=62 gpuT=50 genDone=True
++17.0s cpuFan=2500 gpuFan=2100 cpuT=68 gpuT=50 genDone=True
++18.0s cpuFan=2500 gpuFan=2100 cpuT=62 gpuT=50 genDone=True
++19.0s cpuFan=2500 gpuFan=2200 cpuT=61 gpuT=50 genDone=True
++20.0s cpuFan=2500 gpuFan=2200 cpuT=61 gpuT=49 genDone=True
+generation: {'ok': True, 'eval_count': 900, 'eval_duration': 13055885000, 'wall': 13.35} max_gpu 55 max_gpuFan 2200
+post+0s cpuFan=2500 gpuFan=2200 cpuT=61 gpuT=49
+post+1s cpuFan=2500 gpuFan=2300 cpuT=61 gpuT=49
+post+2s cpuFan=2500 gpuFan=2300 cpuT=61 gpuT=49
+post+3s cpuFan=2500 gpuFan=2400 cpuT=60 gpuT=49
+post+4s cpuFan=2500 gpuFan=2400 cpuT=60 gpuT=49
+post+5s cpuFan=2500 gpuFan=2400 cpuT=60 gpuT=49
+post+6s cpuFan=2500 gpuFan=2400 cpuT=63 gpuT=49
+post+7s cpuFan=2500 gpuFan=2400 cpuT=63 gpuT=49
+post+8s cpuFan=2500 gpuFan=2400 cpuT=63 gpuT=49
+post+9s cpuFan=2500 gpuFan=2400 cpuT=62 gpuT=49
+post+10s cpuFan=2500 gpuFan=2400 cpuT=62 gpuT=49
+post+11s cpuFan=2500 gpuFan=2400 cpuT=62 gpuT=49
+post+12s cpuFan=2500 gpuFan=2400 cpuT=61 gpuT=49
+post+13s cpuFan=2500 gpuFan=2400 cpuT=61 gpuT=49
+post+14s cpuFan=2500 gpuFan=2400 cpuT=61 gpuT=49

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.test_tmp/
+build/
+data/
+dist/AsusFanControlDbg/
+*.spec
+startup_error.log
+.venv/
+.pytest_cache/
+Thumbs.db
+desktop.ini

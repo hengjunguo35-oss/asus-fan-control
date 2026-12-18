@@ -1,0 +1,110 @@
+python : test_apply_custom_parser (test_core.CliParserTests.test_apply_custom_parser) ... ok
+所在位置 行:5 字符: 1
++ python -m unittest discover -s tests -v *> 'docs\evidence\unit_tests. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_apply_cust..._parser) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_apply_preset_parser (test_core.CliParserTests.test_apply_preset_parser) ... ok
+test_conflicting_arguments (test_core.CliParserTests.test_conflicting_arguments) ... ok
+test_custom_requires_both_fans (test_core.CliParserTests.test_custom_requires_both_fans) ... ok
+test_main_maps_atk_error_to_exit_4 (test_core.CliParserTests.test_main_maps_atk_error_to_exit_4) ... 错误：no device
+ok
+test_main_maps_unexpected_oserror_to_exit_3 (test_core.CliParserTests.test_main_maps_unexpected_oserror_to_exit_3) ... 
+错误：未预期的错误：disk error
+ok
+test_main_maps_write_blocked_to_exit_2 (test_core.CliParserTests.test_main_maps_write_blocked_to_exit_2) ... 错误：blocked
+ok
+test_encode_decode_roundtrip (test_core.CurveTests.test_encode_decode_roundtrip) ... ok
+test_interpolation (test_core.CurveTests.test_interpolation) ... ok
+test_parse_curve_spec (test_core.CurveTests.test_parse_curve_spec) ... ok
+test_presets_are_all_valid (test_core.CurveTests.test_presets_are_all_valid) ... ok
+test_validation_rejects_unsafe_curves (test_core.CurveTests.test_validation_rejects_unsafe_curves) ... ok
+test_env_override_is_resolved_and_strict (test_core.DataDirTests.test_env_override_is_resolved_and_strict) ... ok
+test_falls_back_to_next_writable_candidate (test_core.DataDirTests.test_falls_back_to_next_writable_candidate) ... ok
+test_returns_first_candidate_if_none_is_writable (test_core.DataDirTests.test_returns_first_candidate_if_none_is_writab
+le) ... ok
+test_allow_untested_explicitly_allows_writes (test_core.ServiceTests.test_allow_untested_explicitly_allows_writes) ... 
+ok
+test_apply_writes_only_curve_endpoints (test_core.ServiceTests.test_apply_writes_only_curve_endpoints) ... ok
+test_bad_baseline_schema_blocks_apply_and_restore (test_core.ServiceTests.test_bad_baseline_schema_blocks_apply_and_res
+tore) ... ok
+test_corrupt_active_is_treated_as_active_and_guard_still_fires (test_core.ServiceTests.test_corrupt_active_is_treated_a
+s_active_and_guard_still_fires) ... ok
+test_events_log_is_written (test_core.ServiceTests.test_events_log_is_written) ... ok
+test_final_active_save_failure_keeps_pending_record_and_guard_works (test_core.ServiceTests.test_final_active_save_fail
+ure_keeps_pending_record_and_guard_works) ... ok
+test_gpu_failure_rolls_back_and_leaves_no_active_state (test_core.ServiceTests.test_gpu_failure_rolls_back_and_leaves_n
+o_active_state) ... ok
+test_gpu_temp_uses_nvml_fallback_and_acpi_priority (test_core.ServiceTests.test_gpu_temp_uses_nvml_fallback_and_acpi_pr
+iority) ... ok
+test_guard_does_not_trigger_without_active_profile (test_core.ServiceTests.test_guard_does_not_trigger_without_active_p
+rofile) ... ok
+test_guard_respects_gpu_threshold_and_ignores_zero_gpu (test_core.ServiceTests.test_guard_respects_gpu_threshold_and_ig
+nores_zero_gpu) ... ok
+test_guard_triggers_max_curve_once (test_core.ServiceTests.test_guard_triggers_max_curve_once) ... ok
+test_invalid_curve_never_writes (test_core.ServiceTests.test_invalid_curve_never_writes) ... ok
+test_is_verified_model_requires_token_boundary (test_core.ServiceTests.test_is_verified_model_requires_token_boundary) 
+... ok
+test_live_status_guard_hit_is_reported (test_core.ServiceTests.test_live_status_guard_hit_is_reported) ... ok
+test_missing_baseline_with_active_blocks_apply_but_guard_still_cools (test_core.ServiceTests.test_missing_baseline_with
+_active_blocks_apply_but_guard_still_cools) ... ok
+test_mode_change_blocks_apply_and_restore (test_core.ServiceTests.test_mode_change_blocks_apply_and_restore) ... ok
+test_nvml_gpu_temperature_can_trigger_guard (test_core.ServiceTests.test_nvml_gpu_temperature_can_trigger_guard) ... ok
+test_pending_state_write_failure_aborts_before_hardware_write (test_core.ServiceTests.test_pending_state_write_failure_
+aborts_before_hardware_write) ... ok
+test_probe_report (test_core.ServiceTests.test_probe_report) ... ok
+test_restore_command_rejection_fails_even_if_readback_matches (test_core.ServiceTests.test_restore_command_rejection_fa
+ils_even_if_readback_matches) ... ok
+test_restore_mode_mapping_for_all_modes (test_core.ServiceTests.test_restore_mode_mapping_for_all_modes) ... ok
+test_restore_readback_mismatch_keeps_state_and_raises (test_core.ServiceTests.test_restore_readback_mismatch_keeps_stat
+e_and_raises) ... ok
+test_restore_rejects_baseline_from_another_model (test_core.ServiceTests.test_restore_rejects_baseline_from_another_mod
+el) ... ok
+test_restore_requires_model_allowlist_but_allows_explicit_untested (test_core.ServiceTests.test_restore_requires_model_
+allowlist_but_allows_explicit_untested) ... ok
+test_restore_without_baseline_raises (test_core.ServiceTests.test_restore_without_baseline_raises) ... ok
+test_restore_writes_only_baseline_active_slot_and_verifies (test_core.ServiceTests.test_restore_writes_only_baseline_ac
+tive_slot_and_verifies) ... ok
+test_second_apply_keeps_original_baseline (test_core.ServiceTests.test_second_apply_keeps_original_baseline) ... ok
+test_unsupported_model_blocks_writes (test_core.ServiceTests.test_unsupported_model_blocks_writes) ... ok
+test_add_reload_update_delete (test_custom_presets.CustomPresetStoreTests.test_add_reload_update_delete) ... ok
+test_corrupt_file_reports_error_and_can_recover (test_custom_presets.CustomPresetStoreTests.test_corrupt_file_reports_e
+rror_and_can_recover) ... ok
+test_invalid_curves_are_rejected_and_nothing_is_saved (test_custom_presets.CustomPresetStoreTests.test_invalid_curves_a
+re_rejected_and_nothing_is_saved) ... ok
+test_invalid_entries_are_skipped_on_load (test_custom_presets.CustomPresetStoreTests.test_invalid_entries_are_skipped_o
+n_load) ... ok
+test_maximum_number_of_presets (test_custom_presets.CustomPresetStoreTests.test_maximum_number_of_presets) ... ok
+test_names_are_normalized_and_controlled (test_custom_presets.CustomPresetStoreTests.test_names_are_normalized_and_cont
+rolled) ... ok
+test_update_unknown_id_and_failed_save_are_reported (test_custom_presets.CustomPresetStoreTests.test_update_unknown_id_
+and_failed_save_are_reported) ... ok
+test_canvas_mouse_bindings_drive_drag (test_gui_smoke.GuiSmokeTests.test_canvas_mouse_bindings_drive_drag) ... ok
+test_chart_drag_updates_values_and_respects_bounds (test_gui_smoke.GuiSmokeTests.test_chart_drag_updates_values_and_res
+pects_bounds) ... ok
+test_close_cancel_keeps_window_open (test_gui_smoke.GuiSmokeTests.test_close_cancel_keeps_window_open) ... ok
+test_close_confirm_prompts_and_restores_active_curve (test_gui_smoke.GuiSmokeTests.test_close_confirm_prompts_and_resto
+res_active_curve) ... ok
+test_close_prompts_when_only_baseline_remains (test_gui_smoke.GuiSmokeTests.test_close_prompts_when_only_baseline_remai
+ns) ... ok
+test_custom_preset_name_and_invalid_curve_errors (test_gui_smoke.GuiSmokeTests.test_custom_preset_name_and_invalid_curv
+e_errors) ... ok
+test_custom_preset_save_edit_apply_delete (test_gui_smoke.GuiSmokeTests.test_custom_preset_save_edit_apply_delete) ... 
+ok
+test_guard_triggers_through_gui_refresh (test_gui_smoke.GuiSmokeTests.test_guard_triggers_through_gui_refresh) ... ok
+test_initial_state_and_apply_restore_flow (test_gui_smoke.GuiSmokeTests.test_initial_state_and_apply_restore_flow) ... 
+ok
+test_invalid_editor_disables_apply_button (test_gui_smoke.GuiSmokeTests.test_invalid_editor_disables_apply_button) ... 
+ok
+test_primary_apply_with_selected_custom_does_not_overwrite_preset (test_gui_smoke.GuiSmokeTests.test_primary_apply_with
+_selected_custom_does_not_overwrite_preset) ... ok
+test_startup_prefills_editor_from_active_record (test_gui_smoke.GuiSmokeTests.test_startup_prefills_editor_from_active_
+record) ... ok
+test_unverified_model_is_read_only_in_gui (test_gui_smoke.GuiSmokeTests.test_unverified_model_is_read_only_in_gui) ... 
+ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 2.916s
+
+OK

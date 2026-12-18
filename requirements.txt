@@ -1,0 +1,2 @@
+# 运行时不需要任何第三方 Python 包（全部使用 Python 标准库）。
+# 仅支持 Windows 10/11 x64 上的 Python 3.10+；分发目录中的 EXE 不需要安装 Python。

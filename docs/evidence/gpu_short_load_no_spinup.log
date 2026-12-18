@@ -1,0 +1,32 @@
++ 0.0s cpuFan=2200 gpuFan=0 cpuT=58 gpuT=43 genDone=False
++ 1.0s cpuFan=2200 gpuFan=0 cpuT=59 gpuT=49 genDone=False
++ 2.0s cpuFan=2200 gpuFan=0 cpuT=60 gpuT=50 genDone=False
++ 3.0s cpuFan=2200 gpuFan=0 cpuT=60 gpuT=46 genDone=True
++ 4.0s cpuFan=2300 gpuFan=0 cpuT=51 gpuT=44 genDone=True
++ 5.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++ 6.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++ 7.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++ 8.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++ 9.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++10.0s cpuFan=2200 gpuFan=0 cpuT=51 gpuT=44 genDone=True
++11.0s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=44 genDone=True
++12.0s cpuFan=2300 gpuFan=0 cpuT=49 gpuT=44 genDone=True
++13.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++14.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++15.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43 genDone=True
++16.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=44 genDone=True
++17.0s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43 genDone=True
++18.1s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43 genDone=True
+generation result: {'ok': True, 'eval_count': 160, 'eval_duration': 2205279000, 'wall': 2.53}
+post+0s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=43
+post+1s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43
+post+2s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=43
+post+3s cpuFan=2300 gpuFan=0 cpuT=50 gpuT=43
+post+4s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43
+post+5s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43
+post+6s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43
+post+7s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43
+post+8s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=43
+post+9s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=43
+post+10s cpuFan=2200 gpuFan=0 cpuT=49 gpuT=43
+post+11s cpuFan=2200 gpuFan=0 cpuT=50 gpuT=43

@@ -1,0 +1,3 @@
+2026-12-16T22:11:16+08:00 [INFO] Baseline captured: mode=3 cpu_slots=['0', '1', '2'] gpu_slots=['0', '1', '2']
+2026-12-16T22:11:16+08:00 [INFO] Applied fan profile label='安静' source=preset:quiet cpu_code=1 gpu_code=1 baseline_created=True
+2026-12-16T22:11:35+08:00 [INFO] Restore verified: attempts=1 mode_readback=3 slot=2
